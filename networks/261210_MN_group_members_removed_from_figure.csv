@@ -1,0 +1,211 @@
+group,feature,precursor.mass,RTConsensus,componentindex,Compound_Name,Preferred_Temperature,Effect_of_KNO3,Effect_of_FeCl3,Preferred_Glycerol_Concentration,Preferred_Peptone_Concentration
+8 and 8.1,positive-29367,966.5625,2.8607,-1,"C5-O-demethyl, C27-O-olivose K41-A",NA,suppression,NA,NA,NA
+8 and 8.1,positive-31419,966.5642,3.1641,-1,"C5-O-demethyl, C27-O-olivose K41-A",NA,NA,NA,NA,NA
+8 and 8.1,positive-28040,966.5635,2.6132,-1,"C5-O-demethyl, C27-O-olivose K41-A",NA,suppression,NA,NA,NA
+8 and 8.1,positive-34502,966.5631,3.6781,59,"C5-O-demethyl, C27-O-olivose K41-A",NA,NA,NA,NA,NA
+8 and 8.1,negative-7276,947.5234,2.1823,-1,"C5-O-demethyl, C27-O-olivose K41-A",NA,NA,NA,NA,NA
+8 and 8.1,positive-25154,966.5644,2.1752,11,"C5-O-demethyl, C27-O-olivose K41-A",NA,NA,NA,NA,NA
+8 and 8.1,positive-30206,966.5629,2.9668,-1,"C5-O-demethyl, C27-O-olivose K41-A",NA,suppression,NA,≤1.5%,NA
+Potantial contaminations from plant samples in the lab,negative-11853,471.3479,5.9804,-1,echinocystic acid,NA,NA,NA,≤1.5%,NA
+Potantial contaminations from plant samples in the lab,positive-26079,439.3568,2.3232,380,OLEANOLIC ACID CollisionEnergy:205060,NA,NA,NA,≤1.5%,≥1.0%
+Potantial contaminations from plant samples in the lab,positive-8429,225.1485,0.5546,1040,jasmonic acid methyl ester CollisionEnergy:102040,NA,NA,NA,NA,NA
+Potantial contaminations from plant samples in the lab,positive-10260,225.1486,0.648,1040,jasmonic acid methyl ester CollisionEnergy:102040,NA,suppression,NA,NA,NA
+Potantial contaminations from plant samples in the lab,positive-45145,439.3567,5.4315,380,OLEANOLIC ACID CollisionEnergy:205060,NA,NA,NA,NA,NA
+Potantial contaminations from plant samples in the lab,negative-5997,809.4334,1.4982,883,Digitoxoside CollisionEnergy:102040,NA,NA,NA,NA,NA
+Potantial contaminations from plant samples in the lab,positive-39219,439.3563,4.3849,380,OLEANOLIC ACID CollisionEnergy:102040,NA,NA,NA,NA,NA
+Potantial contaminations from plant samples in the lab,positive-7425,391.2479,0.5109,1575,Digoxigenin CollisionEnergy:102040,NA,NA,NA,NA,NA
+Potantial contaminations from plant samples in the lab,negative-11634,471.348,5.6127,-1,echinocystic acid,NA,NA,NA,≤1.5%,≥1.0%
+Susp. cyclo(L-Leu-L-Pro),positive-12587,169.097,0.7888,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-20039,169.097,1.4591,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-28108,169.097,2.6085,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-30434,169.0971,2.9409,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-10831,169.0971,0.6708,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-15909,169.097,1.0487,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+Susp. cyclo(L-Leu-L-Pro),positive-26743,169.0971,2.4152,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,≥1.0%
+Susp. cyclo(L-Leu-L-Pro),positive-22206,169.097,1.7663,118,"Suspect related to cyclo(L-Leu-L-Pro) (predicted molecular formula: C8H12N2O2) with delta m/z -42.047 (putative explanation: Deisopropylation, depropylation, dealkylation|Leu/Ile->Ala substitution|Val->Gly substitution; atomic difference: -3C,-6H|-3C,-6H|-3C,-6H)",NA,NA,NA,NA,NA
+1 and 1.1,positive-38505,964.5837,4.3617,1554,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-48957,964.5839,6.2137,2393,K41-A,NA,suppression,NA,NA,NA
+1 and 1.1,positive-38224,964.5838,4.2182,-1,K41-A,NA,suppression,NA,NA,NA
+1 and 1.1,positive-40434,964.5834,4.5724,-1,K41-A,NA,suppression,NA,≤1.5%,NA
+1 and 1.1,negative-9772,945.5402,3.6774,-1,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-46940,964.5846,5.7505,2393,K41-A,NA,NA,NA,NA,≥1.0%
+1 and 1.1,positive-52847,964.5839,7.7686,-1,K41-A,NA,suppression,NA,≤1.5%,NA
+1 and 1.1,positive-51673,964.584,7.0187,-1,K41-A,NA,suppression,NA,NA,NA
+1 and 1.1,positive-34890,964.5843,3.7376,-1,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-53752,964.5855,8.7764,-1,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,negative-11895,945.5429,5.9975,-1,K41-A,NA,suppression,NA,NA,≥1.0%
+1 and 1.1,positive-41169,964.5819,4.7382,-1,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-46620,964.584,5.618,-1,K41-A,NA,suppression,NA,NA,NA
+1 and 1.1,positive-51628,964.5855,7.0256,-1,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-39894,964.5839,4.5283,1554,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,negative-10859,945.5397,4.7305,697,K41-A,NA,NA,NA,NA,NA
+1 and 1.1,positive-48158,964.584,6.0405,-1,K41-A,NA,suppression,NA,NA,NA
+1 and 1.1,positive-45489,964.5836,5.4497,-1,K41-A,NA,suppression,NA,≤1.5%,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-6745,173.1182,1.8173,-1,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-5666,173.1182,1.2953,165,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-6485,173.1182,1.7296,-1,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-6065,173.1182,1.5065,-1,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-4565,173.1181,0.9335,165,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-9685,173.1183,3.652,-1,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-5216,173.1182,1.0822,-1,6-hydroxy-6-methyloctanoic acid,NA,NA,NA,NA,NA
+6-hydroxy-6methyloctanoic acid (M-H),negative-2153,173.1181,0.4064,165,6-hydroxy-6-methyloctanoic acid,NA,suppression,NA,NA,NA
+2 and 2.1,positive-34553,980.5795,3.69,-1,C27-O-olivose K41-A,NA,suppression,NA,NA,≥1.0%
+2 and 2.1,negative-10473,961.5381,4.3816,189,C27-O-olivose K41-A,NA,suppression,NA,NA,NA
+2 and 2.1,positive-50423,964.5865,6.5132,739,K41-A,NA,NA,NA,NA,NA
+2 and 2.1,negative-9056,961.5388,3.2246,-1,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-36145,980.5792,3.8749,-1,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-37903,980.5764,4.1151,-1,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,negative-9991,961.5382,3.8508,176,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-38427,980.5799,4.2094,-1,C27-O-olivose K41-A,NA,suppression,NA,NA,NA
+2 and 2.1,negative-10136,961.538,4.0484,176,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-32015,980.5802,3.2302,739,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-38978,980.5793,4.4054,-1,C27-O-olivose K41-A,NA,suppression,NA,NA,≥1.0%
+2 and 2.1,positive-37643,980.5807,4.0952,59,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-38749,980.5819,4.2576,59,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-42088,980.5762,4.9141,59,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+2 and 2.1,positive-30914,980.5794,3.1116,-1,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-51926,978.5995,7.1516,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-51568,978.5996,6.8766,2009,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-47215,978.5937,5.8407,-1,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-41526,978.5995,4.7855,-1,C29-O-methyl K41-A,NA,suppression,suppression,NA,NA
+5 and 5.1,positive-52344,978.5995,7.4024,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-50607,978.5994,6.561,381,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-42635,978.6003,5.0072,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-36026,978.6002,3.8354,3142,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,negative-10962,959.5584,4.8061,106,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-51698,978.5995,7.0189,2947,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-41877,978.5984,4.8224,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,negative-12469,959.5589,8.705,-1,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-46097,978.5994,5.6351,-1,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-47105,978.5954,5.814,3326,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+5 and 5.1,positive-43173,978.5992,5.0526,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-46435,978.5991,5.6611,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,≥1.0%
+5 and 5.1,negative-12122,959.5583,6.7936,-1,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+5 and 5.1,positive-47744,978.5994,5.9659,-1,C29-O-methyl K41-A,≥30°,suppression,NA,NA,NA
+7 and 7.1,positive-31942,950.5686,3.2615,501,C5-O-demethyl K41-A,NA,NA,NA,NA,NA
+7 and 7.1,positive-34575,950.5693,3.6931,-1,C5-O-demethyl K41-A,≥30°,NA,NA,NA,NA
+7 and 7.1,positive-41228,950.5683,4.7466,-1,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+7 and 7.1,positive-41461,950.5751,4.8076,-1,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+7 and 7.1,positive-32716,950.5691,3.407,2126,C5-O-demethyl K41-A,NA,NA,NA,NA,NA
+7 and 7.1,negative-9285,931.5276,3.3944,-1,C5-O-demethyl K41-A,NA,NA,NA,NA,NA
+7 and 7.1,positive-37789,950.5677,4.1121,-1,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+7 and 7.1,positive-38536,950.5678,4.2399,-1,C5-O-demethyl K41-A,≤30°,suppression,NA,NA,NA
+11 and 11.1,negative-10205,831.4752,4.0192,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+11 and 11.1,positive-28887,850.5156,2.7528,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+11 and 11.1,positive-32386,850.5166,3.3937,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+11 and 11.1,negative-9211,831.4756,3.3325,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+11 and 11.1,positive-35458,850.5154,3.8026,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+11 and 11.1,negative-9410,831.4755,3.4375,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+11 and 11.1,positive-40837,850.5154,4.6241,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+11 and 11.1,positive-38450,850.515,4.2229,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+11 and 11.1,positive-38411,850.5138,4.2218,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+11 and 11.1,positive-39137,850.515,4.3431,1561,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+11 and 11.1,positive-37105,850.5154,4.0227,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+11 and 11.1,negative-10579,831.4754,4.3549,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+11 and 11.1,positive-33078,850.5156,3.4373,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+11 and 11.1,positive-42244,850.515,4.8522,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+11 and 11.1,positive-40539,850.5146,4.5872,-1,"C29-O-methyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+11 and 11.1,negative-10810,831.4757,4.6202,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+11 and 11.1,negative-10351,831.4753,4.2016,-1,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,≥1.0%
+Arenaric acid (M+NH4),positive-35978,818.4898,3.8553,-1,Arenaric acid,NA,suppression,NA,NA,NA
+Arenaric acid (M+NH4),positive-43712,818.49,5.1793,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-44275,818.4896,5.3166,3576,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-30171,818.4909,2.9636,250,Arenaric acid,NA,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-45296,818.4899,5.4143,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-40001,818.4892,4.4854,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-30425,818.4921,2.9639,206,Arenaric acid,NA,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-34148,818.4892,3.5963,-1,Arenaric acid,NA,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-44247,818.4937,5.2857,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-37176,818.4903,4.0463,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M+NH4),positive-42940,818.4897,4.9706,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M-H),negative-11080,799.4497,4.7508,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M-H),negative-10398,799.449,4.2727,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M-H),negative-8350,799.4502,2.7455,-1,Arenaric acid,NA,NA,NA,NA,NA
+Arenaric acid (M-H),negative-10745,799.4496,4.5065,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M-H),negative-11422,799.4498,5.3133,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+Arenaric acid (M-H),negative-10188,799.4495,4.0698,-1,Arenaric acid,≥30°,NA,NA,≤1.5%,NA
+Arenaric acid (M-H),negative-9635,799.4498,3.5991,-1,Arenaric acid,NA,NA,NA,NA,NA
+Arenaric acid (M-H),negative-9862,799.4491,3.771,-1,Arenaric acid,NA,suppression,NA,≤1.5%,≥1.0%
+Arenaric acid (M-H),negative-9051,799.4498,3.1949,-1,Arenaric acid,NA,NA,NA,≤1.5%,≥1.0%
+Arenaric acid (M-H),negative-10024,799.4496,3.8335,-1,Arenaric acid,NA,NA,NA,≤1.5%,NA
+Arenaric acid (M-H),negative-10585,799.4493,4.3591,-1,Arenaric acid,≥30°,NA,NA,NA,NA
+4.1,positive-29426,822.4852,2.8367,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+4.1,positive-25032,822.4846,2.1729,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,NA
+4.1,positive-28195,822.4859,2.6459,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+4.1,positive-25111,822.4802,2.1872,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+4.1,positive-24426,822.4856,2.0486,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+4.1,positive-25083,822.4836,2.1981,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+4.1,positive-27561,822.4837,2.4927,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+4.1,positive-28845,822.4841,2.7653,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,≥1.0%
+4.1,positive-20525,822.4845,1.6178,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+4.1,positive-20052,822.4841,1.5643,-1,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+6 and 6.1,positive-36071,936.5543,3.9105,-1,"C5,6-di-O-demethyl  K41-A",NA,NA,NA,NA,≥1.0%
+6 and 6.1,positive-34599,936.5538,3.6487,787,"C5,6-di-O-demethyl  K41-A",NA,suppression,NA,NA,NA
+6 and 6.1,positive-29465,936.5528,2.7746,-1,"C5,6-di-O-demethyl  K41-A",NA,NA,NA,NA,NA
+6 and 6.1,negative-7925,917.5119,2.5478,111,"C5,6-di-O-demethyl K41-A",NA,suppression,NA,NA,NA
+6 and 6.1,positive-32861,936.5577,3.3943,-1,"C5,6-di-O-demethyl  K41-A",NA,induction,NA,NA,NA
+6 and 6.1,positive-33018,936.5554,3.4204,1368,"C5,6-di-O-demethyl  K41-A",NA,suppression,NA,NA,≥1.0%
+12.1,positive-48004,1064.6372,6.0292,-1,C6-O-demethyl K41-B,NA,NA,NA,NA,NA
+12.1,positive-43378,1064.63,5.1507,11,C6-O-demethyl K41-B,NA,NA,NA,NA,NA
+12.1,positive-43471,1064.6335,5.121,11,C6-O-demethyl K41-B,NA,NA,NA,NA,NA
+12.1,positive-44134,1064.6351,5.2866,-1,C6-O-demethyl K41-B,NA,NA,NA,NA,NA
+12.1,positive-43447,1064.6362,5.0577,1742,C6-O-demethyl K41-B,NA,suppression,NA,NA,NA
+12.1,positive-41174,1064.6367,4.7439,-1,C6-O-demethyl K41-B,NA,suppression,NA,NA,NA
+12.1,positive-41956,1064.6359,4.8374,11,C6-O-demethyl K41-B,NA,suppression,NA,≤1.5%,NA
+3.1,positive-40731,836.4999,4.6177,-1,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+3.1,negative-8322,817.4596,2.788,275,C27-O-deglycosyl K41-A,NA,suppression,NA,NA,NA
+3.1,positive-40916,836.501,4.6812,-1,C27-O-deglycosyl K41-A,NA,suppression,NA,NA,NA
+3.1,positive-33886,836.4996,3.5504,-1,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+3.1,positive-31397,836.4996,3.1226,-1,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+3.1,positive-26807,836.4997,2.4331,-1,C27-O-deglycosyl K41-A,≥30°,NA,NA,NA,NA
+3.1,positive-40534,836.5039,4.5984,-1,C27-O-deglycosyl K41-A,NA,NA,NA,NA,NA
+3.1,positive-28730,836.4997,2.7281,-1,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+3.1,positive-39327,836.5013,4.4007,-1,C27-O-deglycosyl K41-A,NA,NA,NA,NA,NA
+3.1,positive-38958,836.4957,4.3183,3600,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+3.1,negative-5697,817.4602,1.4366,-1,C27-O-deglycosyl K41-A,NA,NA,NA,NA,NA
+3.1,positive-41873,836.5014,4.7997,-1,C27-O-deglycosyl K41-A,NA,suppression,NA,NA,NA
+3.1,positive-29209,836.5001,2.8133,3494,C27-O-deglycosyl K41-A,NA,NA,NA,NA,NA
+9,positive-44357,934.5768,5.3162,451,C15-demethoxy K41-A,NA,NA,NA,NA,NA
+9,positive-37486,934.5763,4.1047,-1,C15-demethoxy K41-A,NA,induction,NA,NA,NA
+9,positive-40538,934.5738,4.562,-1,C15-demethoxy K41-A,NA,NA,NA,NA,NA
+9,positive-46915,934.5733,5.7613,897,C15-demethoxy K41-A,NA,induction,suppression,NA,NA
+9,positive-42075,934.565,4.8676,-1,C15-demethoxy K41-A,NA,NA,NA,NA,NA
+9,positive-38624,934.5729,4.2842,451,C15-demethoxy K41-A,NA,induction,NA,NA,NA
+9.1,negative-11107,915.5328,4.9476,71,C15-demethoxy K41-A,NA,NA,NA,≤1.5%,NA
+9.1,negative-11746,915.5326,5.7508,-1,C15-demethoxy K41-A,NA,induction,NA,NA,NA
+9.1,negative-11294,915.533,5.1035,283,C15-demethoxy K41-A,NA,induction,NA,NA,NA
+9.1,negative-11081,915.5248,4.8547,147,C15-demethoxy K41-A,NA,NA,NA,NA,NA
+9.1,negative-10698,915.5368,4.5137,-1,C15-demethoxy K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-40298,950.5687,4.549,2748,C5-O-demethyl K41-A,NA,suppression,NA,NA,≥1.0%
+polyethers small network,positive-43559,950.5681,5.157,2091,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+polyethers small network,negative-8601,947.5222,2.9616,66,"C5-O-demethyl, C27-O-olivose K41-A",NA,suppression,NA,NA,NA
+polyethers small network,positive-43101,950.5689,5.104,2091,C5-O-demethyl K41-A,NA,suppression,NA,NA,≥1.0%
+polyethers small network,negative-11072,931.5283,4.7894,239,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+polyethers small network,positive-33215,936.5536,3.4696,1025,"C5,6-di-O-demethyl  K41-A",NA,suppression,NA,NA,NA
+polyethers small network,negative-8791,947.5221,2.9974,66,"C5-O-demethyl, C27-O-olivose K41-A",NA,suppression,NA,NA,NA
+polyethers small network,positive-41819,950.5689,4.7845,2748,C5-O-demethyl K41-A,NA,NA,NA,NA,NA
+polyethers small network,negative-11089,961.5415,4.8666,176,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-38877,964.5861,4.3009,3124,K41-A,NA,NA,NA,NA,NA
+polyethers small network,negative-11300,961.5374,5.0849,58,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-32324,850.5153,3.3058,2264,"C29-O-methyl, C27-O-deglycoside K41-A",≥30°,suppression,NA,NA,≥1.0%
+polyethers small network,negative-11180,931.5288,4.9599,239,C5-O-demethyl K41-A,NA,suppression,NA,NA,NA
+polyethers small network,positive-43775,978.5995,5.2249,381,C29-O-methyl K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-33166,936.5527,3.4742,1025,"C5,6-di-O-demethyl  K41-A",NA,suppression,NA,NA,NA
+polyethers small network,positive-21925,822.4834,1.7495,2497,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,suppression,NA,NA,NA
+polyethers small network,negative-11040,961.5382,4.7851,176,C27-O-olivose K41-A,NA,suppression,NA,NA,NA
+polyethers small network,positive-33530,980.579,3.5107,3880,C27-O-olivose K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-34554,836.4996,3.6654,2006,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+polyethers small network,positive-22873,822.4844,1.843,2497,"C5-O-demethyl, C27-O-deglycoside K41-A",NA,NA,NA,NA,NA
+polyethers small network,negative-11156,961.538,4.8602,176,C27-O-olivose K41-A,NA,suppression,NA,NA,NA
+polyethers small network,negative-10540,945.5433,4.433,58,K41-A,NA,NA,NA,NA,NA
+polyethers small network,positive-45268,978.5988,5.4549,2161,C29-O-methyl K41-A,NA,suppression,NA,NA,NA
+polyethers small network,negative-11020,961.539,4.7964,176,C27-O-olivose K41-A,NA,suppression,NA,NA,NA
+polyethers small network,positive-45264,978.5995,5.4429,2161,C29-O-methyl K41-A,NA,induction,NA,NA,NA
+polyethers small network,positive-26218,822.484,2.3853,2006,"C5-O-demethyl, C27-O-deglycoside K41-A",≥30°,NA,NA,NA,NA
+polyethers small network,positive-41973,964.5836,4.8325,381,K41-A,NA,suppression,NA,NA,NA
+polyethers small network,positive-34195,818.4864,3.6058,3124,Arenaric acid,NA,NA,NA,NA,NA
+polyethers small network,positive-25777,836.5008,2.324,2264,C27-O-deglycosyl K41-A,≥30°,suppression,NA,NA,NA
+polyethers small network,positive-33142,980.5798,3.5011,3880,C27-O-olivose K41-A,NA,suppression,NA,≤1.5%,≥1.0%
+Suspect related to cyclo(Phe-Leu),positive-9758,211.1442,0.6507,118,"Suspect related to cyclo(Phe-Leu) (predicted molecular formula: C6H18N4O4) with delta m/z -50.015 (putative explanation: Phe->Pro substitution; atomic difference: -4C,-2H)",NA,NA,NA,NA,≥1.0%
+Suspect related to cyclo(Phe-Leu),positive-4423,211.144,0.349,118,"Suspect related to cyclo(Phe-Leu) (predicted molecular formula: C6H18N4O4) with delta m/z -50.015 (putative explanation: Phe->Pro substitution; atomic difference: -4C,-2H)",NA,NA,NA,NA,NA
+Suspect related to cyclo(Phe-Leu),positive-19980,211.1328,1.471,118,"Suspect related to cyclo(Phe-Leu) (predicted molecular formula: C6H18N4O4) with delta m/z -50.015 (putative explanation: Phe->Pro substitution; atomic difference: -4C,-2H)",NA,NA,NA,NA,NA

@@ -1,0 +1,23 @@
+file,main_compound_found,main_ion_mz,RT_pure_run_min,assigned_to_Fig3,matching_metabolomics_feature_RT_min,note
+20230106_SC_EG_19_dual.mzML,K-41A,964.584 [M+NH4]+,5.29,1,5.25,
+20230106_SC_EG_20_dual.mzML,m/z of C27-O-olivose K-41A,980.579 [M+NH4]+,3.78,2,3.78,"was 4.12 (largest peak) in v2; 4.12 is an isomer"
+20230106_SC_EG_2_dual.mzML,C27-O-deglycosyl K-41A + compound 11,836.500 [M+NH4]+,2.96,3,2.92,mixture of 3 and 11
+20230106_SC_EG_12_dual.mzML,C5-O-demethyl C27-O-deglycosyl K-41A,822.484 [M+NH4]+,1.77,4,1.75,
+20230106_SC_EG_6_dual.mzML,C29-O-methyl K-41A,978.599 [M+NH4]+,6.20,5,6.22,
+20230106_SC_EG_14_dual.mzML,C5 6-di-O-demethyl K-41A,936.553 [M+NH4]+,3.47,6,3.47,"was 2.77 (largest peak) in v2; also contains a 950.568 isomer at 4.49 min"
+20230106_SC_EG_1_dual.mzML,m/z of C5-/C6-O-demethyl K-41A,950.568 [M+NH4]+,4.09,7 or 13,4.11,same RT as SC_EG_3
+20230106_SC_EG_3_dual.mzML,m/z of C5-/C6-O-demethyl K-41A,950.568 [M+NH4]+,4.13,7 or 13,4.11,same RT as SC_EG_1 -> 7 and 13 co-elute (one feature)
+20230106_SC_EG_13_dual.mzML,C5-O-demethyl C27-O-olivose K-41A,966.564 [M+NH4]+,2.67,8,2.61,also a 980.579 isomer at 3.69 min
+20230106_SC_EG_5_dual.mzML,C15-demethoxy K-41A,934.574 [M+NH4]+,5.12,9,5.11,
+20230106_SC_EG_18_dual.mzML,m/z of arenaric acid,818.489 [M+NH4]+,3.74,10 (to confirm),3.77,"4.29 min isomer at 37%; no pure run has the 4.28 min peak as main compound"
+20230106_SC_EG_8_dual.mzML,C29-O-methyl C27-O-deglycosyl K-41A,850.515 [M+NH4]+,4.01,11,4.02,
+20230106_SC_EG_16_dual.mzML,compounds 5 + 11,978.599 / 850.515,6.22 / 4.02,(5 and 11),,mixture
+20230106_SC_EG_7_dual.mzML,C6-O-demethyl K-41B,1064.636 [M+NH4]+,5.06,12,5.06,
+20230106_SC_EG_17_dual.mzML,6-hydroxy-6-methyloctanoic acid,173.118 [M-H]-,0.38,14,0.41,SI Fig. S5 = SC-EG-17
+20230106_SC_EG_10_dual.mzML,desferrioxamine E,601.355 [M+H]+,0.31,15,0.31,
+20230106_SC_EG_9_dual.mzML,cyclo(Trp-Thr),286.120 [M-H]- / 288.134 [M+H]+,0.22-0.31,16,none,"SI Fig. S17 = SC-EG-09; extract feature 288.134 elutes at 0.38 min and no [M-H]- feature exists -> not confirmed"
+20230106_SC_EG_4_dual.mzML,isomer of C29-O-methyl K-41A,978.599 [M+NH4]+,5.66,not in Fig. 3,5.66,
+20230106_SC_EG_21_dual.mzML,unknown,595.38 [M+H]+ / 593.37 [M-H]-,0.70,not assigned,,
+20230106_SC_EG_11_dual.mzML,no clear compound,,,not assigned,,
+20230106_SC_EG_15_dual.mzML,no clear compound,,,not assigned,,
+20230106_Req.mzML,1-min run (no LC),,,not assigned,,
